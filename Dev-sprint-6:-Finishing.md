@@ -11,13 +11,13 @@
 * Refined auto-generated content in the Explorer view to more clearly explain results
 * Made UI/UX refinements to the explorer view and homepage based on user testing
 
-#Learning goals
+# Learning goals
 * Are consumers able to understand the results of their query? What factors affect their ability to interpret it? 
 * What information is useful when downloading incident-data? Does the UI make sense? 
 * Is information about UCR participation valuable to consumers?
 * What information do consumers expect to find on the About page? For those already familiar with the CDE, what are their current expectations for the product? 
 
-#What we learned
+# What we learned
 **Feedback from Research**
 * Consumers are enthusiastic about what they see. Maps and visualizations make the data more accessible. 
 * Our current approach for downloading bulk incident data appears to be working. Savvy users are familiar with working with large data sets in this way. 
@@ -39,7 +39,7 @@
 
 
 
-*[Sprint X recap](X)
+*[Sprint 5 recap](https://docs.google.com/presentation/d/1xR1X2ntwIs7KbXBsCJgWv6PABguDvsut1IdatAy_Skc/edit)
 
 # Next steps
 * 
