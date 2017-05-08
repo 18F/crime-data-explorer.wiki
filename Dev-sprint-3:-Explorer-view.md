@@ -17,7 +17,8 @@
 * Users want to choose a crime and a location from the homepage.
 * Users felt like there was a missing 
 “go” button.
-* Highlighting the API is important for users that may bypass the “explorer experience” and head straight for the data.  
+* Highlighting the API is important for users that may bypass the “explorer experience” and head straight for the data. 
+ 
 **Explorer view:**
 * Users responded positively to the basic navigational structure & design direction
 * The “overview” and census data sections need revision so they can provide better context for the rest of the page.
