@@ -19,7 +19,18 @@ Users have confidence in the data when they know the source, methodology, and ha
 **Experts** expect files ranging from 1.5 – 2 gigs in size, but older versions of Excel truncate files with more than 65,536 rows. Continue to explore the best way to shape csv files.
 The CDE needs to clearly explain what the different datasets are (SRS, NIBRS) and how they will be made available (in what formats). 
 Dynamic feedback about dataset usage, updates, and common questions would be valuable to users.
-*[Sprint 2 recap](https://docs.google.com/presentation/d/1ihO3gbYsPvpmaI088OlwXrTXkqWxFFZFAevG-wBqzbw/edit#slide=id.g1a66688545_0_192)
+
+* Downloads and previews help users understand what is in the data and are useful even if they ultimately will use the API. API=Build something, Download=Data
+Users want to understand the source of the data - who is providing it and why? 
+* Points of contact and ability to provide feedback are important
+* Need to more clearly explain what the different data sets are (SRS, NIBRS) and how they will be made available (in what formats) 
+* Users want to be able to preview, or quickly scan the contents of a download to get a “sense of the data”, and then refer to documentation, such as a glossary of terms and a schema, to answer specific questions about how the data was collected and how it may be used.** 
+* While experts prefer more, rather than less data, it’s easy to get lost in large datasets if you don’t know what you’re looking for. 
+* Users expect to do some manipulation of the data in order to fit their needs. 
+* Feedback about dataset usage, updates, and common questions would be useful to users
+* Things that failed- type of data design and wording needs refinement, “timeframe” option for slicing, 
+
+*[Sprint 2 recap](https://docs.google.com/presentation/d/1fc9pyHfGXI2o3AA_hxPe04KiiqXTjfnsKOlDB_QOK_k/edit)
 
 # Next steps
 * Build core components of “explorer view” - basic visualizations & navigation of data
