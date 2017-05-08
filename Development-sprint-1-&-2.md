@@ -4,19 +4,26 @@
 # Participants
 * 18F team conducted 4, 1hr remote interviews with data experts working in the private and public sector
 # Learning goals
-* What is the purpose of the download page within the context of the broader CDE experience? 
-* What kinds of use cases should the download view support compared to the “explorer view” and what is made possible via the API? 
-* In what ways to do the interests of novices and expert consumers differ when it comes to the download page? 
-* When is a user likely to bypass the download view and head straight for the API? 
-* How do users expect to navigate the data? To what extent do we need to promote discoverability at this stage of the experience? 
-* What kind of metadata, or supporting detail, is necessary to explain what each data set consists of? 
-* To what extent do we need to explain the difference between SRS and NIBRS data
-* What’s most important when reviewing a CSV? 
-* What kind of questions do users have when they download data about a specific offense, location, and timeframe, but in two different formats - summary and NIBRS? 
-* How do users react when they scan the contents of our revised/sample CSV? Can they quickly develop a sense of what they’re looking at? What kinds of questions do they begin to have about the contents? Are the column headings easy to understand? 
-* How do users plan to use the CSV we’ve generated for them? How could we facilitate the joining of datasets for further analysis? 
-* What is the impact, or burden to the user, of providing datasets in pieces (for example, aggravated assaults for new jersey over the last 10 years may be too large to download as a single file and may need to be downloaded as 3 parts) 
+* When do users want access to the API vs data downloads?
+* What is an acceptable size for a data download?
+* What are important details to include with data downloads? 
 
 # Scenario 
 # What we learned
+*[Sprint 2 recap](https://docs.google.com/presentation/d/1ihO3gbYsPvpmaI088OlwXrTXkqWxFFZFAevG-wBqzbw/edit#slide=id.g1a66688545_0_192)
+
+Expert analysts will use the API if they want to build something and downloads if they want a static data file.
+Consumers want to quickly scan the contents of a download to understand what’s included and then refer to documentation, such as a glossary of terms and a schema, to answer specific questions.
+Users have confidence in the data when they know the source, methodology, and have access to a point of contact.
+
+Experts expect files ranging from 
+1.5 – 2 gigs in size, but older versions of Excel truncate files with more than 65,536 rows. Continue to explore the best way to shape csv files.
+The CDE needs to clearly explain what the different datasets are (SRS, NIBRS) and how they will be made available 
+(in what formats).
+Dynamic feedback about dataset usage, updates, and common questions would be valuable to users.
+
 # Next steps
+* Build core components of “explorer view” - basic visualizations & navigation of data
+* Validate & refine design approach
+* Begin developing content to support the data & schedule a workshop with CJIS to develop a longterm approach for content management
+* Make decisions about file size to support as data downloads
