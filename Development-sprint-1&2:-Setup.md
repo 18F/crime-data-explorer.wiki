@@ -10,7 +10,6 @@
 * What is an acceptable size for a data download?
 * What are important details to include with data downloads? 
 
-# Scenario 
 # What we learned
 **Expert analysts** will use the API if they want to build something and downloads if they want a static data file.
 Consumers want to quickly scan the contents of a download to understand what’s included and then refer to documentation, such as a glossary of terms and a schema, to answer specific questions.
@@ -37,3 +36,6 @@ Users want to understand the source of the data - who is providing it and why?
 * Validate & refine design approach
 * Begin developing content to support the data & schedule a workshop with CJIS to develop a longterm approach for content management
 * Make decisions about file size to support as data downloads
+
+# Prototype tested 
+
