@@ -25,4 +25,5 @@
 
 * [[Dev sprint 1&2: Setup]]
 * [[Dev sprint 3: Explorer view]]
+* [[Dev sprint 4: Explorer & Context]]
 
