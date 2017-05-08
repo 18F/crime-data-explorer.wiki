@@ -16,10 +16,13 @@
 # What we learned
 > “I see this as the highlights — you’re showing me the big picture.”
 CRIMINAL JUSTICE ADVOCATE
+
 > “This is what people have been waiting for.”
 STATE UCR PROGRAM MANAGER
+
 > “You’re showing us things we would like to do in our work, but isn’t possible today.”
 CJIS SA
+
 > “You’re showing us things we would like to do in our work, but isn’t possible today.”
 CJIS SA
 
