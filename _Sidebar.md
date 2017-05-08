@@ -21,7 +21,8 @@
 * [[Sprint 2: National, State, and Local Data]]
 * [[Sprint 3: NIBRS Snapshot]]
 
-### Prototyping
+### Design & Development
 
 * [[Development sprint 1]]
+* [[Development sprint 3: Explorer view]]
 
