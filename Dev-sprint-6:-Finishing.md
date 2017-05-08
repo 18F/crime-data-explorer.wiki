@@ -1,5 +1,5 @@
 # Research plan
-* [Conversation guide] (https://docs.google.com/document/d/1Ifn49MMh_R7coOwh2XtlZu92PZDtBgwa6zllV5J5Fm4/edit)
+* [Conversation guide](https://docs.google.com/document/d/1Ifn49MMh_R7coOwh2XtlZu92PZDtBgwa6zllV5J5Fm4/edit)
 
 # Participants
 * 18F and CJIS team members participated in 3, 1hr remote interviews with a range of prospective users (UCR program manager, data reporter, data journalist / advocate) to better understand how they wish to interact with the CDE. Specifically, these tests focused on refining the Crime Data Explorer and designing the About page.
