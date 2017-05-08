@@ -42,7 +42,7 @@
 *[Sprint 5 recap](https://docs.google.com/presentation/d/1xR1X2ntwIs7KbXBsCJgWv6PABguDvsut1IdatAy_Skc/edit)
 
 # Next steps
-* 
+Sprint 6 is about wrapping up core functionality & preparing the CDE for initial beta testing. As the last 2-weeks before the next scope of work starts, Sprint 6 will be followed by a “transitionary sprint” that helps us plan out a strategy for launch and prioritize features for the months ahead. Feature development will start again in Sprint 8.
 
 # Prototype tested
 Invision link or screenshots
