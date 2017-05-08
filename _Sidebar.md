@@ -27,4 +27,5 @@
 * [[Dev sprint 3: Explorer view]]
 * [[Dev sprint 4: Explorer & Context]]
 * [[Dev sprint 5: Finishing]]
+* [[Dev sprint 7: Hardening]]
 
