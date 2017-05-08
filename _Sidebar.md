@@ -23,6 +23,6 @@
 
 ### Design & Development
 
-* [[Development sprint 1]]
+* [[Development sprint 1&2: Setup]]
 * [[Development sprint 3: Explorer view]]
 
