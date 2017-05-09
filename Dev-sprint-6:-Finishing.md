@@ -11,6 +11,16 @@
 * Address critical performance issues
 * Advance designs for county-level perspectives
 
+# Learning goals
+* How well do users understand the purpose, goals, and limitations of the CDE? For people with pre-existing knowledge of the CDE, what have they heard about it? What are their expectations? (About page & background ) 
+* How do user react to the general organization & presentation of the site?  
+* For people familiar with the UCR program: how does the lack of estimates (or apparent differences between the data presented by the CDE and published CIUS reports) affect their interpretation of the results and the utility of the data overall? 
+* How does knowledge of agency participation for a location affect the interpretation of results? 
+* What do they think about the county-level designs? (County Design) 
+* What background information is helpful when viewing county-level detail? 
+* How would you expect to navigate to city-based data from here? 
+
+
 # What we learned
 * Overall, reactions were positive. Both participants saw the CDE as a significant improvement over the existing UCR website.
 * Users have varying perspectives as to what the CDE is meant to be - at times, we heard “portal for data entry” and “real-time.” 
