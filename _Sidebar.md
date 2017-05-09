@@ -29,4 +29,6 @@
 * [[Dev sprint 5: Data & Downloads]]
 * [[Dev sprint 6: Finishing]]
 * [[Dev sprint 7: Hardening]]
+* [[Dev sprint 8: Transition]]
+* [[Dev sprint 9: New direction]]
 
