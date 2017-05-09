@@ -1,19 +1,7 @@
 # Research plan
-* [Conversation guide] (x)
+* [Alignment workshop](https://docs.google.com/presentation/d/1aK1T3_IIw4om23XmcQt5qLxB2Q_I-s7KyhXraquw9WA/edit#slide=id.g167459c3ce_0_198)
 
-# Participants
-* 18F team conducted 4, 1hr remote interviews with data experts working in the private and public sector
+* 18F team visited CJIS to conduct alignment and planning meetings with key stakeholders.
 
-# Learning goals
-*  
-
-# What we learned
-**Expert analysts** will use the API if they want to build something and downloads if they want a static data file.
-
-*[Sprint X recap](X)
-
-# Next steps
-* 
-
-# Prototype tested
-Invision link or screenshots
+# What we did
+Unlike previous sprints, Sprint 7 will not be aimed at developing new features, but rather, “hardening” the application for testing and preparing for a workshop that helps outline our remaining priorities  
