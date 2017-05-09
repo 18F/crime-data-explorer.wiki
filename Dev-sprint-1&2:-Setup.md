@@ -1,6 +1,6 @@
 # Research plan
 * [Sprint 1 Review](https://docs.google.com/presentation/d/1TcEnlN2Wi3r2A0Pz5lE1o3ouXBpgvoIxxApNt3oWk7o/edit#slide=id.g167459c3ce_0_198)
-* [Sprint 2 conversation guide](https://docs.google.com/document/d/1p6GIMrmeK4yvrCz74VrcPr2Wq76Qb2dnqyNsPNJhDfc/edit)
+* [Conversation guide](https://docs.google.com/document/d/1p6GIMrmeK4yvrCz74VrcPr2Wq76Qb2dnqyNsPNJhDfc/edit)
 
 # Participants
 * 18F team conducted 4, 1hr remote interviews with data experts working in the private and public sector
