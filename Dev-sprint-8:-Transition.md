@@ -27,7 +27,8 @@ To assess the usability of the API the 18F and CJIS team spoke with 3 participan
 **ORI level navigation**
 * UCR staff we spoke with receive requests from a broad spectrum of consumers that are similar to our target audience for the CDE. The general public tends to think about crime in terms of “towns and cities”, not ORI. 
 * When visualized, low amounts of data raise concerns about the integrity of the data. 
-*[Sprint X recap](X)
+
+*[Sprint 8 recap](https://docs.google.com/presentation/d/18RLUL7mhdgHr5IAhkJm9FSIZnhb6LLC_QFjOmgjID6I/edit#slide=id.g167459c3ce_0_198)
 
 # Key quotes
 > “The charts and graphs are nice, but just give me the data.”
