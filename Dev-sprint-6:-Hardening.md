@@ -1,5 +1,5 @@
 # Research plan
-* [Conversation guide] (x)
+* [Conversation guide](https://docs.google.com/document/d/1eveykSemSdJrVHTfHkP3OOCI_D2xfeVtSqTG-MIxjs4/edit)
 
 # Participants
 * 18F team conducted 2, 1hr remote interviews with an open data expert and a UCR program manager to gather feedback on the design and development of the Crime Data Explorer.
