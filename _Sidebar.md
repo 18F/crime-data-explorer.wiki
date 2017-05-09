@@ -26,6 +26,6 @@
 * [[Dev sprint 1&2: Setup]]
 * [[Dev sprint 3: Explorer view]]
 * [[Dev sprint 4: Explorer & Context]]
-* [[Dev sprint 5: Finishing]]
-* [[Dev sprint 6: Hardening]]
+* [[Dev sprint 5: Data & Downloads]]
+* [[Dev sprint 6: Finishing]]
 
