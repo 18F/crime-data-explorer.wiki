@@ -28,4 +28,5 @@
 * [[Dev sprint 4: Explorer & Context]]
 * [[Dev sprint 5: Data & Downloads]]
 * [[Dev sprint 6: Finishing]]
+* [[Dev sprint 7: Hardening]]
 
