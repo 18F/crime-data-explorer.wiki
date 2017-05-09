@@ -48,6 +48,9 @@ Sprint 9 was about improving the granularity of the Crime Data Explorer experien
 
 # Prototype tested
 Prototype links: 
+
 [Homepage](https://crime-data-prototypes.fr.cloud.gov/demos/map-w-cities/ )
+
 [City perspective](https://crime-data-prototypes.fr.cloud.gov/demos/city-explore/)
+
 [Agency perspective](https://gsa.invisionapp.com/share/AGB9BLN2X#/screens/228525228_Updated_Agency_Level_View_4-11-17)
