@@ -4,6 +4,8 @@ Welcome! This wiki is home to the Crime Data Explorer’s design and planning do
 
 18F is partnering with the FBI to develop a tool that allows law enforcement agencies and the general public to explore and access U.S. crime data. As part of this effort, we’re interviewing people who have experience working with [Uniform Crime Reporting](https://ucr.fbi.gov/) data, developing prototypes, and testing our assumptions in usability sessions.
 
+## Approach
+
 ## Key documents
 * [[MVP Vision]]
 * [[Datasets]]
