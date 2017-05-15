@@ -17,6 +17,3 @@
 
 # Prototype tested
 Invision link or screenshots
-
-Dev sprint 4: Explorer & Context
-Dev sprint 5: Finishing
