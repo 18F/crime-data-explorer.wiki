@@ -7,7 +7,7 @@ Welcome! This wiki is home to the Crime Data Explorer’s design and planning do
 ## Approach
 The Crime Data Explorer (CDE) makes Uniform Crime Reporting (UCR) data more accessible to law enforcement and the general public. It does this by providing high-level visualizations that inform and orient users to the data available, while making more granular details available via downloadable datasets and an application program interface (API).
 
-The CDE was designed and built to meet a wide range of users needs whose experience with crime data ranges from novice to expert. Examples of novice users are members of the general public with limited experience looking at and interpreting crime data and are most interested in high-level trends and crime in their area. Expert users range from academics to reporters to data scientists who are want access to granular data to answer their questions. 
+The CDE was designed and built to meet a wide range of users needs whose experience with crime data ranges from novice to expert. Examples of novice users are members of the general public with limited experience looking at and interpreting crime data and are most interested in high-level trends and crime in their area. Expert users range from academics to reporters to data scientists access granular data to answer their questions. 
 
 ## Key documents
 * [[MVP Vision]]
