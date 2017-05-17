@@ -15,4 +15,4 @@ The CDE was designed and built to meet a wide range of users needs whose experie
 * [[Data Filters]]
 * [[Experience Principles]]
 * [[Content Guide]]
-* [[What's in the CDE?]]
+* [What's in the CDE?](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/CDE%20Pilot%20Testing_1sheet_5.12.17.pdf)
