@@ -1,5 +1,5 @@
 # Research plan
-* [Conversation guide](https://docs.google.com/document/d/1Ifn49MMh_R7coOwh2XtlZu92PZDtBgwa6zllV5J5Fm4/edit)
+[Conversation guide](https://docs.google.com/document/d/1Ifn49MMh_R7coOwh2XtlZu92PZDtBgwa6zllV5J5Fm4/edit)
 
 # Participants
 * 18F and CJIS team members participated in 3, 1hr remote interviews with a range of prospective users (UCR program manager, data reporter, data journalist / advocate) to better understand how they wish to interact with the CDE. Specifically, these tests focused on refining the Crime Data Explorer and designing the About page.
@@ -39,7 +39,7 @@
 
 
 
-*[Sprint 5 recap](https://docs.google.com/presentation/d/1xR1X2ntwIs7KbXBsCJgWv6PABguDvsut1IdatAy_Skc/edit)
+[Sprint 5 recap](https://docs.google.com/presentation/d/1xR1X2ntwIs7KbXBsCJgWv6PABguDvsut1IdatAy_Skc/edit)
 
 # Next steps
 Sprint 6 is about wrapping up core functionality & preparing the CDE for initial beta testing. As the last 2-weeks before the next scope of work starts, Sprint 6 will be followed by a “transitionary sprint” that helps us plan out a strategy for launch and prioritize features for the months ahead. Feature development will start again in Sprint 8.
