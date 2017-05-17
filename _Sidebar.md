@@ -33,5 +33,5 @@
 * [[Dev sprint 9: New direction]]
 * [[Dev sprint 10: Agency perspective]]
 * [[Dev sprint 11: Agencies become real]]
-* [[Dev sprint 12]]
-* [[Dev sprint 13]]
+* [[Dev sprint 12: To come]]
+* [[Dev sprint 13: To come]]
