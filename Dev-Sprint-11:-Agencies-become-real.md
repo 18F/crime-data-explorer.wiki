@@ -1,6 +1,12 @@
 # What we did
 Advancing the agency perspective: This sprint we focused on advancing the agency view & refining our understanding of how search should work. Specifically, we built the framework for the page & started integrating live data with key components. 
 
+# Learning goals
+* What is the user experience moving from a state page to an agency page?
+* How can we improve the experience of looking up and searching for an agency?
+* Does the combination of revised and legacy rape bar charts and trends make sense to users? How can it be improved/simplified?
+* How do users feel about the about the data content provided on the explorer view?
+
 # Research plan
 [Conversation guide](https://docs.google.com/document/d/1VTp8guNnR4yj34lQfCIJSlJIqxw_aBF17xTdPmkaMbk/edit)
 
