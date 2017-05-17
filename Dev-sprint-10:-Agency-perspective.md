@@ -7,7 +7,10 @@
 * Submitted all required documentation for the FBI’s ATO process.
 * Implemented selected enhancements & bug fixes.
 
-[Conversation guide](https://docs.google.com/document/d/1uOLvkBEhN6rZO6xo2CtdCnHJlZS1ntcmP1Ge1ILDVNk/edit)and members of the CJIS team conducted 5, 1 hour qualitative interviews with members of the law enforcement and UCR community.
+[Conversation guide](https://docs.google.com/document/d/1uOLvkBEhN6rZO6xo2CtdCnHJlZS1ntcmP1Ge1ILDVNk/edit)
+
+# Participants
+18F and members of the CJIS team conducted 5, 1 hour qualitative interviews with members of the law enforcement and UCR community.
 
 # What we learned
 * The law enforcement personnel we spoke with reacted positively to the agency perspective. 
@@ -30,4 +33,5 @@
 
 # Prototype tested
 https://crime-data-prototypes.fr.cloud.gov/demos/agency-search/
+
 https://crime-data-explorer-demo.fr.cloud.gov/
