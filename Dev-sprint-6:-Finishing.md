@@ -1,5 +1,5 @@
 # Research plan
-* [Conversation guide](https://docs.google.com/document/d/1eveykSemSdJrVHTfHkP3OOCI_D2xfeVtSqTG-MIxjs4/edit)
+[Conversation guide](https://docs.google.com/document/d/1eveykSemSdJrVHTfHkP3OOCI_D2xfeVtSqTG-MIxjs4/edit)
 
 # Participants
 * 18F team conducted 2, 1hr remote interviews with an open data expert and a UCR program manager to gather feedback on the design and development of the Crime Data Explorer.
@@ -28,7 +28,7 @@
 * Users expect to be able to drill-down into location-specific details.
 * Consumers prefer raw data when downloading it, but will need additional context in order to work with it.
 
-*[Sprint 6 recap](https://docs.google.com/presentation/d/1u5XMv-7CcsNiOWer65DtouyqhZ1sQOHihFu8k1YhW2s/edit#slide=id.g1ca1534b51_0_0)
+[Sprint 6 recap](https://docs.google.com/presentation/d/1u5XMv-7CcsNiOWer65DtouyqhZ1sQOHihFu8k1YhW2s/edit#slide=id.g1ca1534b51_0_0)
 
 # Next steps
 * Planning
