@@ -4,6 +4,7 @@
 * [[Data Filters]]
 * [[Experience Principles]]
 * [[Content Guide]]
+* [[Style Guide]]
 
 ## Research
 
