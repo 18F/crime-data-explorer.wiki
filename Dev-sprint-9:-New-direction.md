@@ -9,7 +9,7 @@ Sprint 9 was about improving the granularity of the Crime Data Explorer experien
 
 
 # Research plan
-* [Conversation guide](https://docs.google.com/document/d/1Ns33oEIgXcFD6z1zbnnZGnMyF8W-RM4_xCYjd3IdUZk/edit)
+[Conversation guide](https://docs.google.com/document/d/1Ns33oEIgXcFD6z1zbnnZGnMyF8W-RM4_xCYjd3IdUZk/edit)
 
 # Participants
 * 18F team conducted 8, 1 hour remote interviews. Participants included product designers that have worked with crime data, a data scientist, CJIS staff, and several UCR program staff. We conducted qualitative research to gather feedback on the user experience for 2 distinct prototypes to better understand needs and expectations.
@@ -39,7 +39,7 @@ Sprint 9 was about improving the granularity of the Crime Data Explorer experien
 * State UCR programs see the CDE as a useful tool for submitting data and in some cases, expect real-time updates.
 * UCR data experts are in a unique position to provide feedback about the accuracy of the data presented by the CDE and where we need to improve.
 
-*[Sprint X recap](X)
+[Sprint X recap](X)
 
 # Next steps
 * Move forward with enabling the agency perspective
