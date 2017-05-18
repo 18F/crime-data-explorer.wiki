@@ -39,7 +39,7 @@ Sprint 9 was about improving the granularity of the Crime Data Explorer experien
 * State UCR programs see the CDE as a useful tool for submitting data and in some cases, expect real-time updates.
 * UCR data experts are in a unique position to provide feedback about the accuracy of the data presented by the CDE and where we need to improve.
 
-[Sprint X recap](X)
+[Sprint 9 recap](https://docs.google.com/presentation/d/1qW-Bun4E-n8lUAXgeQL89UIPWiWXjpYIyOj-WPrbFFE/edit)
 
 # Next steps
 * Move forward with enabling the agency perspective
