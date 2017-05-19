@@ -31,7 +31,17 @@
 * Continue integrating backend services with the design to support the dynamic display of data. 
 
 
-# Prototype tested ![https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_3_a.png](Screen A)
+# Prototype tested 
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_3_a.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_3_b.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_3_c.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_3_d.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_3_e.png)
+
+
+
+
+
 
 
 
