@@ -22,7 +22,7 @@
 * Users weren’t clear on the difference between the trend & incident details charts. 
 * Participants that are familiar with the UCR program were concerned that they “mixed summary & IBR data” 
 
-[Sprint 3 recap]()
+[Sprint 3 recap](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/recaps/Dev%20Sprint%203%20Recap.pdf)
 
 # Next steps
 * Refine designs based on user feedback 
@@ -31,5 +31,7 @@
 * Continue integrating backend services with the design to support the dynamic display of data. 
 
 
-# Prototype tested 
+# Prototype tested ![https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_3_a.png](Screen A)
+
+
 
