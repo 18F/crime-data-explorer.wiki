@@ -25,7 +25,7 @@ Users want to understand the source of the data - who is providing it and why?
 * Feedback about dataset usage, updates, and common questions would be useful to users
 * Things that failed- type of data design and wording needs refinement, “timeframe” option for slicing, 
 
-*[Sprint 2 recap]()
+[Sprint 2 recap]()
 
 # Next steps
 * Build core components of “explorer view” - basic visualizations & navigation of data
