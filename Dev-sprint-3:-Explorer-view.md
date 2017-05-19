@@ -1,7 +1,3 @@
-# Research plan
-* [Sprint 1 Review](https://docs.google.com/presentation/d/1TcEnlN2Wi3r2A0Pz5lE1o3ouXBpgvoIxxApNt3oWk7o/edit#slide=id.g167459c3ce_0_198)
-* [Sprint 3 conversation guide](https://docs.google.com/document/d/1z0KCYcuMNeq-8TnCgxmyVcHuNszJNnShLpSvH1ZAY2I/edit)
-
 # Participants
 * 18F team conducted 6, 1hr remote interviews with a range of prospective users to better understand how they wish to interact with the CDE. Specifically, these tests focused on exploring design directions for the CDE homepage and refining approaches for the navigation and display of state-based crime data. 
 
@@ -18,7 +14,7 @@
 * Users felt like there was a missing 
 “go” button.
 * Highlighting the API is important for users that may bypass the “explorer experience” and head straight for the data. 
- 
+
 **Explorer view:**
 * Users responded positively to the basic navigational structure & design direction
 * The “overview” and census data sections need revision so they can provide better context for the rest of the page.
@@ -26,7 +22,7 @@
 * Users weren’t clear on the difference between the trend & incident details charts. 
 * Participants that are familiar with the UCR program were concerned that they “mixed summary & IBR data” 
 
-*[Sprint 3 recap](https://docs.google.com/presentation/d/1g2NncNt5YQr8YaRoyqbhAx20U6HbeIi4LcNM3qetYxY/edit#slide=id.g167459c3ce_0_198)
+[Sprint 3 recap]()
 
 # Next steps
 * Refine designs based on user feedback 
