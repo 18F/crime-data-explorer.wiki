@@ -7,7 +7,6 @@
 * Submitted all required documentation for the FBI’s ATO process.
 * Implemented selected enhancements & bug fixes.
 
-[Conversation guide](https://docs.google.com/document/d/1uOLvkBEhN6rZO6xo2CtdCnHJlZS1ntcmP1Ge1ILDVNk/edit)
 
 # Participants
 18F and members of the CJIS team conducted 5, 1 hour qualitative interviews with members of the law enforcement and UCR community.
@@ -23,8 +22,6 @@
 * NIBRS reporting agency are concerned when viewing the CDE that the NIBRS data they collect isn’t being leveraged by the CDE because the only see SRS crimes.
 * There is confusion around the UCR transition to NIBRS and how SRS fits in. 
 
-[Sprint 10 recap](https://docs.google.com/presentation/d/1sldhIqvwjVm3KQz-MqFGTIuXX0cHbtSHsp8XHnHDlzM/edit#slide=id.g1d6ff9ca85_4_19)
-
 # Next steps
 * Build the key components of the agency view (bar charts, tables, sparklines) & and start API integration
 * Advance our understanding of how the agency perspective will be perceived by both law enforcement and the general public
@@ -35,3 +32,5 @@
 https://crime-data-prototypes.fr.cloud.gov/demos/agency-search/
 
 https://crime-data-explorer-demo.fr.cloud.gov/
+
+
