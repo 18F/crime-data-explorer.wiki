@@ -1,9 +1,3 @@
-# Research plan
-[Conversation guide](https://docs.google.com/document/d/1eveykSemSdJrVHTfHkP3OOCI_D2xfeVtSqTG-MIxjs4/edit)
-
-# Participants
-* 18F team conducted 2, 1hr remote interviews with an open data expert and a UCR program manager to gather feedback on the design and development of the Crime Data Explorer.
-
 # What we did
 * Complete remaining integration work for the explorer view 
 * Build an about page that explains the goals & limitations of the CDE
@@ -20,6 +14,8 @@
 * What background information is helpful when viewing county-level detail? 
 * How would you expect to navigate to city-based data from here? 
 
+# Participants
+* 18F team conducted 2, 1hr remote interviews with an open data expert and a UCR program manager to gather feedback on the design and development of the Crime Data Explorer.
 
 # What we learned
 * Overall, reactions were positive. Both participants saw the CDE as a significant improvement over the existing UCR website.
@@ -27,8 +23,6 @@
 * Not everyone understands why some states report SRS, or NIBRS.
 * Users expect to be able to drill-down into location-specific details.
 * Consumers prefer raw data when downloading it, but will need additional context in order to work with it.
-
-[Sprint 6 recap](https://docs.google.com/presentation/d/1u5XMv-7CcsNiOWer65DtouyqhZ1sQOHihFu8k1YhW2s/edit#slide=id.g1ca1534b51_0_0)
 
 # Next steps
 * Planning
@@ -39,4 +33,5 @@
 * Design polish
 
 # Prototype tested
-Invision link or screenshots
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_6_a.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_6_b.png)
