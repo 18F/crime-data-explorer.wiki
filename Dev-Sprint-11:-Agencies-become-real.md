@@ -7,9 +7,6 @@ Advancing the agency perspective: This sprint we focused on advancing the agency
 * Does the combination of revised and legacy rape bar charts and trends make sense to users? How can it be improved/simplified?
 * How do users feel about the about the data content provided on the explorer view?
 
-# Research plan
-[Conversation guide](https://docs.google.com/document/d/1VTp8guNnR4yj34lQfCIJSlJIqxw_aBF17xTdPmkaMbk/edit)
-
 # Participants
 * 18F team and the CJIS team conducted 5, 1hr remote interviews with law enforcement, state UCR reps, and data journalist.
 
@@ -22,8 +19,6 @@ Advancing the agency perspective: This sprint we focused on advancing the agency
 * Law enforcement are likely not primary users of the CDE due to the timeliness of the data. However, they are interested in how the CDE represents their communities. 
 * Participants want to know how participation and the voluntary nature of the program affects the integrity of the results. 
 
-[Sprint 11 recap](https://docs.google.com/presentation/d/1pwHuzavlz2Wz3nTi9khedAP8sAzm42Jfssi5okzyEmY/edit#slide=id.g1d6ff9ca85_4_19)
-
 # Next steps
 * Continue evolving the agency view - begin implementing the search interface and make design/content changes based on this week’s testing.
 * Begin expanding the API to allow for the downloading of incident-level data for a given agency and year.
@@ -32,6 +27,12 @@ Advancing the agency perspective: This sprint we focused on advancing the agency
 
 
 # Prototype tested
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_11_a.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_11_b.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_11_c.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_11_d.png)
+
+
 https://gsa.invisionapp.com/share/CDBKYMSYT#/screens/232264257_State_1
 
 https://gsa.invisionapp.com/share/CDBKYMSYT#/screens/232264327
