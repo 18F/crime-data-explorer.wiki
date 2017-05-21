@@ -29,8 +29,3 @@ CJIS SA
 * Add a mechanism to allow for the collection of user feedback
 * Incorporate design and usability testing feedback 
 * Provide documentation for use of the API 
-
-
-# Prototype tested
-Invision link or screenshots
-
