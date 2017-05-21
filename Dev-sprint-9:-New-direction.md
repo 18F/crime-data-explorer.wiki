@@ -7,10 +7,6 @@ Sprint 9 was about improving the granularity of the Crime Data Explorer experien
 * Continued to improve the accessibility of the API by adding an overview that more clearly explains what to expect from the service and how to use it.
 * Selected bug fixes & UI/UX enhancements. 
 
-
-# Research plan
-[Conversation guide](https://docs.google.com/document/d/1Ns33oEIgXcFD6z1zbnnZGnMyF8W-RM4_xCYjd3IdUZk/edit)
-
 # Participants
 * 18F team conducted 8, 1 hour remote interviews. Participants included product designers that have worked with crime data, a data scientist, CJIS staff, and several UCR program staff. We conducted qualitative research to gather feedback on the user experience for 2 distinct prototypes to better understand needs and expectations.
 
@@ -39,14 +35,19 @@ Sprint 9 was about improving the granularity of the Crime Data Explorer experien
 * State UCR programs see the CDE as a useful tool for submitting data and in some cases, expect real-time updates.
 * UCR data experts are in a unique position to provide feedback about the accuracy of the data presented by the CDE and where we need to improve.
 
-[Sprint 9 recap](https://docs.google.com/presentation/d/1qW-Bun4E-n8lUAXgeQL89UIPWiWXjpYIyOj-WPrbFFE/edit)
-
 # Next steps
 * Move forward with enabling the agency perspective
 * Include estimated data in the "explorer" view
 * Expand access to the data via the API
 
 # Prototype tested
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_9_a.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_9_b.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_9_c.png)
+
+
+
+
 Prototype links: 
 
 [Homepage](https://crime-data-prototypes.fr.cloud.gov/demos/map-w-cities/ )
