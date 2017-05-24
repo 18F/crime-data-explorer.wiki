@@ -1,5 +1,5 @@
 # Participants
-* 18F team conducted 6, 1hr remote interviews with a range of prospective users to better understand how they wish to interact with the CDE. Specifically, these tests focused on exploring design directions for the CDE homepage and refining approaches for the navigation and display of state-based crime data. 
+18F team conducted 6, 1hr remote interviews with a range of prospective users to better understand how they wish to interact with the CDE. Specifically, these tests focused on exploring design directions for the CDE homepage and refining approaches for the navigation and display of state-based crime data. 
 
 # Learning goals
 * What do users expect to learn from the homepage?
