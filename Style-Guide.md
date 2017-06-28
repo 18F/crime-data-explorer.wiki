@@ -7,7 +7,12 @@ Elements of the Crime Data Explorer visual design style guide. The Sketch file c
 ## Accessible Color Combinations
 Tool: https://toolness.github.io/accessible-color-matrix/
 
-![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_508colors-1.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_508colors-1A.png)
 ![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_508colors-2.png)
 ![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_508colors-3.png)
 ![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_508colors-4.png)
+
+
+# Typography
+
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_Type-1.png)
