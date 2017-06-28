@@ -13,3 +13,5 @@ Tool: https://toolness.github.io/accessible-color-matrix/
 ## Mobile Typography
 Some styles stay the same in mobile, these are the ones that change:
 
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_Typography_Mobile.png)
+
