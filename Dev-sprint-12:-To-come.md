@@ -15,4 +15,4 @@ This sprint we focused on building the framework for the agency view and startin
 
 
 # Prototype tested
-![]()
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Dev_sprint_12.png)
