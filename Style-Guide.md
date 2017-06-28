@@ -15,4 +15,15 @@ Tool: https://toolness.github.io/accessible-color-matrix/
 
 # Typography
 
+## Page Headlines
 ![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_Type-1.png)
+
+## Charts
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_type-2.png)
+
+## Body
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_type-3.png)
+
+## Mobile Typography
+Some styles stay the same in mobile, these are the ones that change:
+
