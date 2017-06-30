@@ -40,6 +40,8 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 ## Specific words and phrases
 
+* **actual data** refers to data that hasn't been estimated and is sourced from reports sent directly to the state UCR program, or in some cases directly to the FBI. Don't say _raw_ or _unestimated data_. _Actual data submitted to the FBI_, or _Data from actual reports submitted to the FBI_. 
+
 * **CJIS Division** is acceptable on the second reference
 
 * **data** takes a singular verb (like _agenda_) to be more approachable. If you need to draw a distinction between two pieces of data, use _datasets_ instead. For example, “The data is inconclusive,” or “The datasets are inconsistent with each other.”
@@ -64,9 +66,13 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 * **people**, not _persons_
 
+* **raw data** shouldn't be used to refer to data on the Crime Data Explorer. Say "actual data" instead. See the entry above for a phrasing suggestion for _actual data_.
+
 * **statistics** may imply a false sense of accuracy or certainty in the data. When in doubt, use _data_ instead.
 
 * **Summary Reporting System (SRS)** is the FBI’s reporting system for summarizing crime trends and arrests known to law enforcement. For clarity, we refer to this type of crime data as _summary (SRS) data_.
+
+* **unestimated data** shouldn't be used to refer to data on the Crime Data Explorer. Say "actual data" instead. See the entry above for a phrasing suggestion for _actual data_.
 
 * **Uniform Crime Reporting (UCR) Program**
 
