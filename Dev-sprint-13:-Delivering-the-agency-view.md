@@ -38,4 +38,4 @@ Broader considerations
 * Experts advise designing and building for maintainability in terms of data updates & changes to the platform.
 
 # Prototype tested
-![]![](()https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2013%20Recap_3.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2013%20Recap_3.png?raw=true)
