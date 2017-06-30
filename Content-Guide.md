@@ -40,7 +40,7 @@ _Voice_ is what makes all of your communications sound like they came from the s
 
 ## Specific words and phrases
 
-* **actual data** refers to data that hasn't been estimated and is sourced from reports sent directly to the state UCR program, or in some cases directly to the FBI. Don't say _raw_ or _unestimated data_. _Actual data submitted to the FBI_, or _Data from actual reports submitted to the FBI_. 
+* **actual data** refers to data that hasn't been estimated and is sourced from reports sent directly to the state UCR program, or in some cases directly to the FBI. Don't say _raw_ or _unestimated data_. Suggested phrasing: _Actual data submitted to the FBI_, or _Data from actual reports submitted to the FBI_. 
 
 * **CJIS Division** is acceptable on the second reference
 
