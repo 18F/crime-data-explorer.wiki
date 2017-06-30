@@ -37,6 +37,6 @@
 * [[Dev sprint 10: Agency perspective]]
 * [[Dev sprint 11: Agencies become real]]
 * [[Dev sprint 12: Pre launch]]
-* [[Dev sprint 13: Pre launch]]
+* [[Dev sprint 13: Delivering the agency view]]
 * [[Dev sprint 14]]
 * [[Dev sprint 15]]
