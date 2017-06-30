@@ -38,5 +38,5 @@
 * [[Dev sprint 11: Agencies become real]]
 * [[Dev sprint 12: Agency search & view]]
 * [[Dev sprint 13: Delivering the agency view]]
-* [[Dev sprint 14]]
+* [[Dev sprint 14: Design refinements & hardening]]
 * [[Dev sprint 15]]
