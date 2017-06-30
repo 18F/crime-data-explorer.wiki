@@ -31,4 +31,10 @@ During this sprint we set a release date for the CDE of June 30, 2017 and focuse
 
 
 # Design refinements
-![]()
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2014%20Recap%20%26%20Sprint%2015%20Plan%20%20(1).png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2014%20Recap%20%26%20Sprint%2015%20Plan%20%20(2).png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2014%20Recap%20%26%20Sprint%2015%20Plan%20%20(3).png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2014%20Recap%20%26%20Sprint%2015%20Plan%20%20(4).png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2014%20Recap%20%26%20Sprint%2015%20Plan%20%20(5).png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2014%20Recap%20%26%20Sprint%2015%20Plan%20%20(6).png)
+![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/Sprint%2014%20Recap%20%26%20Sprint%2015%20Plan%20.png)
