@@ -1,4 +1,4 @@
-Welcome! This wiki is home to the Crime Data Explorer’s design and planning documentation.
+Welcome! This wiki is home to the [Crime Data Explorer](https://crime-data-explorer.fr.cloud.gov/)’s design and planning documentation.
 
 ## Background
 
