@@ -1,4 +1,4 @@
-These are the main elements of the Crime Data Explorer style guide. The Sketch file can be found [here](https://github.com/18F/crime-data-explorer/blob/master/design/CDE-styleguide_softlaunch_6.29.17.sketch), as well as Sketch mockups of each of the main pages.
+These are the main elements of the Crime Data Explorer style guide. The Sketch file can be found [here](https://github.com/18F/crime-data-explorer/blob/master/design/CDE-styleguide_softlaunch_7.14.17.sketch), as well as Sketch mockups of each of the main pages.
 
 # Colors and Accessible Combinations
 Tool: https://toolness.github.io/accessible-color-matrix/
