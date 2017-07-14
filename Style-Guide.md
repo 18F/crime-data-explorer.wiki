@@ -8,16 +8,16 @@ Tool: https://toolness.github.io/accessible-color-matrix/
 
 # Typography
 
-![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_Typography_Desktop.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/design/SG_Typography_Desktop-7.17.png)
 
 ## Mobile Typography
 Some styles stay the same in mobile, these are the ones that change:
 
-![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_Typography_Mobile.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/design/SG_Typography_mobile-7.17.png)
 
 # Buttons and Lists
 
-![](https://github.com/18F/crime-data-explorer/blob/master/project%20status%20reports/pngs/SG_Buttons-Lists.png)
+![](https://github.com/18F/crime-data-explorer/blob/master/design/SG_buttons%26lists-7.17.png)
 
 Some styles stay the same in mobile, these are the ones that change:
 
