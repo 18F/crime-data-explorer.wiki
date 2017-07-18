@@ -5,7 +5,7 @@
 * [[Experience Principles]]
 * [[Content Guide]]
 * [[Style Guide]]
-* [[Project updates]]
+* [[Project Updates]]
 
 
 ## Research
