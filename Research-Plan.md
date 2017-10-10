@@ -1,9 +1,3 @@
-[Process](#process)  
-[Learning goals](#learning-goals)  
-[Recruiting](#recruiting)  
-[Interview discussion guide](#interview-discussion-guide)  
-[Resources](#resources)
-
 ## Process
 
 ### Primary research
